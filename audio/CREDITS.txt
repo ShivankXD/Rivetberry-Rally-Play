@@ -1,0 +1,25 @@
+Rivetberry Rally | Sound credits
+
+Music by MintoDog
+Depot — Racing Game Menu
+https://opengameart.org/content/racing-game-menu
+Marmalade Falls, including final lap — Joyful Jungle
+https://opengameart.org/content/joyful-jungle
+Moonkite Harbor, including final lap — Pure Raceway
+https://opengameart.org/content/pure-raceway
+Podium and finish stings — Racing Game Finish Jingle
+https://opengameart.org/content/racing-game-finish-jingle
+
+Interface sounds by Kenney
+https://opengameart.org/content/interface-sounds
+
+Effects by rubberduck
+https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+https://opengameart.org/content/100-cc0-sfx
+https://opengameart.org/content/100-cc0-sfx-2
+
+The source recordings are released under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Music was level matched and transcoded for browser playback. Selected
+effects were trimmed, resampled and sequenced into a single sample bank.
+The game layers and filters the samples in real time.
